@@ -1,4 +1,4 @@
-#Last Modified: Sat Nov 14 11:15:38 UTC 2026
+#Last Modified: Sat Nov 21 12:15:25 UTC 2026
 /log info "Start importing CN_IP_List!"
 /ip firewall address-list
 add list=CN address=1.0.1.0/24 
